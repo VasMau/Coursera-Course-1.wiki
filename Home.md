@@ -1,0 +1,4 @@
+Welcome to the Coursera-Course-1 wiki!
+
+Data Science as a "science". The course provides: "(1) an introduction to the key ideas behind working with data in a scientific way that will produce new and reproducible insight, (2) an introduction to the tools that will allow you to execute on a data analytic strategy, from raw data in a database to a completed report with interactive graphics, and (3) on giving you plenty of hands on practice so you can learn the techniques for yourself." (1 Jeff Leek from Data Science introductory notes)
+"Github is a tool for collaborative code sharing and editing. During this course and other courses in the track you will be submitting links to files you publicly place in your Github account as part of your Course Projects. If you are concerned about preserving your anonymity you should set up an anonymous Github account and be careful not to include any information you do not want made available to peer evaluators." (2 Jeff Leek)
